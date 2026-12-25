@@ -1,0 +1,17 @@
+﻿Code,Likely root cause,Use it when
+R1 Delivery proof,No proof needed for a delivery attempt,Marked unavailable or returned without a real attempt; courier refuses doorstep delivery
+R2 Late delivery,No control or updates on late deliveries,"Order is late or stuck in transit, with no claim of a false attempt"
+R3 Item check,No reliable check of items before dispatch,"Items missing, wrong, damaged or different from what was shown"
+R4 Refund status,No refund status or deadline,Money is owed back and hasn't arrived
+R5 Support route,"No route to a person, or proper ticket closure",The main complaint is about support itself; otherwise use it as the second code
+R6 App fault,Login or app fault,"OTP, login, blank screen, slow app or a broken feature"
+R7 Shut out,"Blocked or shut out, with no way to appeal","Device blocked, KYC rejected, licence demanded or area not served"
+R8 Unclear terms,"Price, order or payment terms not made clear","Price, minimum order or payment option differs from what the customer expected"
+R9 Language,App language not supported,Can't read the language the app uses
+R10 Range or search,Product range or search gap,"Wanted products or brands are missing, or can't be found"
+R11 Rewards,Rewards not delivered as promised,"Gift, level reward or points missing, late or removed"
+R12 Cancelled order,Orders cancelled without a clear reason,"Order cancelled by the company or system, not by the customer"
+R13 Other,A real problem that fits no other code,Say what the gap is in Your note
+R0 Not enough info,Not enough information,"Negative, but gives no specific problem"
+OK No problem,No problem reported,Praise or neutral comment
+R14 Price level,Prices not competitive with the local market,"Says prices are high, or no better than local shops or wholesalers"

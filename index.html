@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Gokul portfolio</title>
+<meta name="claude:search" content="Personal portfolio page of an operations and customer experience professional. Introduces the person, features a customer experience case study with a small chart, and lists work experience, results and tools. Bold turmeric yellow and red signboard look. Also called a personal website, online resume or project showcase.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Mukta:wght@400;500;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#17140d);--ink:light-dark(#1d1a14,#f6f0e2);--mute:light-dark(#5d574b,#b9b09c);--line:light-dark(#dcd6c8,#3d372a);--sun:light-dark(#ffc629,#3a2c05);--panel:light-dark(#fff,#211d14);--red:light-dark(#c1121f,#ff6b6b);--redt:light-dark(#f0a3a8,#8c3a3d);--bar:light-dark(#3b362c,#d8cfba);--bart:light-dark(#b9b2a3,#6b6453)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 Mukta,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.big{font-family:"Baloo 2",Mukta,system-ui,sans-serif;line-height:1.08;margin:0;text-wrap:balance}
+h1{font-size:clamp(34px,4.8vw,52px);font-weight:800}h2{font-size:clamp(28px,3.4vw,40px);font-weight:800}h3{font-size:24px;font-weight:700}
+p{margin:0;max-width:66ch}a{color:inherit}.band{padding:clamp(32px,4.5vw,64px) max(5vw,16px)}.in{max-width:1200px;margin:auto}.sun{background:var(--sun)}.lead{font-size:19px;margin-top:14px}.mute{color:var(--mute)}.sm{font-size:15px}
+.btn{display:inline-block;margin-top:24px;padding:12px 22px;border-radius:8px;background:var(--ink);color:var(--bg);font-weight:700;text-decoration:none}.btn:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.hero{display:grid;gap:32px;align-items:center}@media(min-width:900px){.hero{grid-template-columns:1fr 1fr;gap:56px}}
+.card{display:block;background:var(--panel);border-radius:14px;padding:clamp(18px,3vw,30px);text-decoration:none}.card:hover h3{text-decoration:underline}
+.r{display:grid;grid-template-columns:minmax(110px,38%) 1fr 30px;gap:10px;align-items:center;font-size:16px;line-height:1.15;min-height:32px}.r b:last-child{text-align:right}.t{display:flex;gap:2px;height:18px}.t i{display:block;background:var(--bar)}.t i+i{background:var(--bart)}.t i:last-child{border-radius:0 4px 4px 0}.hot{font-weight:700}.hot i{background:var(--red)}.hot i+i{background:var(--redt)}
+.job{display:grid;gap:8px 40px;padding:26px 0;border-top:2px solid var(--ink);margin-top:24px}.job+.job{margin-top:0}@media(min-width:800px){.job{grid-template-columns:220px 1fr}}.job ul{margin:0;padding-left:20px}.job li{margin-bottom:8px}
+.show{display:grid;gap:24px 40px;margin-top:26px}@media(min-width:800px){.show{grid-template-columns:repeat(3,1fr)}}.show .big{font-size:48px;font-weight:800;display:block}
+.sk{display:grid;gap:22px 40px;margin-top:22px}@media(min-width:800px){.sk{grid-template-columns:repeat(3,1fr)}}
+</style></head><body>
+<header class="band sun"><div class="in hero"><div><h1>I’m Gokul. I find out why customers complain, and fix the cause.</h1>
+<p class="lead">I have five years in operations, analytics and process improvement, in consumer fintech and at an AI-native start-up. I turn repeated problems into clear processes and practical automation.</p>
+<a class="btn" href="kirana-club-cx-teardown/index.html">See my Kirana Club case study</a></div>
+<a class="card" href="kirana-club-cx-teardown/index.html"><h3>What 400 shopkeeper reviews say about Kirana Club</h3><p class="sm mute" style="margin:6px 0 14px">Five most common problems. Darker is the main complaint, lighter is also mentioned.</p>
+<div class="r hot"><span>Support can’t resolve it</span><span class="t"><i style="width:29%"></i><i style="width:71%"></i></span><b>31</b></div>
+<div class="r"><span>Late delivery</span><span class="t"><i style="width:54.8%"></i><i style="width:12.9%"></i></span><b>21</b></div>
+<div class="r"><span>Missing or wrong items</span><span class="t"><i style="width:51.6%"></i><i style="width:9.7%"></i></span><b>19</b></div>
+<div class="r"><span>Login or app fault</span><span class="t"><i style="width:41.9%"></i><i style="width:12.9%"></i></span><b>17</b></div>
+<div class="r"><span>Products or search missing</span><span class="t"><i style="width:35.5%"></i><i style="width:6.5%"></i></span><b>13</b></div></a>
+</div></header>
+<section class="band"><div class="in"><h2>Featured project: Kirana Club CX teardown</h2><p class="lead">An independent study of what frustrates shopkeepers, why it happens and what to fix first. Support was the main complaint in 9 reviews but came up in 22 more, usually after an order had already gone wrong.</p>
+<div class="show"><div><span class="big">400</span>public reviews in five languages, sorted into 14 root causes</div><div><span class="big">5</span>priority fixes, covering 82 of the 115 reviews that named a problem</div><div><span class="big">3</span>automations for claims, failed deliveries and delay updates, with a claims rule you can try</div></div>
+<a class="btn" href="kirana-club-cx-teardown/index.html">Open the case study</a></div></section>
+<section class="band" style="padding-top:0"><div class="in"><h2>Where I’ve done this before</h2>
+<div class="job"><div><h3>FIKA</h3><p class="mute">AI-native start-up</p></div><ul><li>Helped deliver AI voice agents</li><li>Helped deliver quality scoring using AI language models</li><li>Automated management reports, with alerts when a number crosses its limit</li></ul></div>
+<div class="job"><div><h3>WeRize</h3><p class="mute">Consumer fintech</p></div><ul><li>Built a root-cause framework that cut issue resolution time by <b>25%</b></li><li>Standardised operating procedures across <b>7 regions</b></li><li>Set one system for call outcomes and quality scoring across those regions</li></ul></div></div></section>
+<section class="band sun"><div class="in"><h2>What I work with</h2><div class="sk"><div><h3>Analysis</h3><p>Excel, SQL, Power BI and basic Python. Root-cause analysis, Pareto ranking and dashboards.</p></div><div><h3>Process</h3><p>Operating procedures, escalation paths, quality scoring and issue categories that teams can use.</p></div><div><h3>AI and automation</h3><p>AI tagging and quality scoring, voice agents, automated reports and alerts. Claude and ChatGPT every day.</p></div></div></div></section>
+</body></html>

@@ -1,0 +1,401 @@
+﻿review_id,date,stars,language,stage,main_code,second_code,developer_replied,summary
+1,2026-12-21,5,Hinglish,Not clear,OK,,No,
+2,2026-12-21,2,English,Delivery,R3,R1,No,"Courier logged customer as unavailable without phoning; wrong item sent; app and box invoices disagree on quantity, so short stock was charged"
+3,2026-12-21,1,Hinglish,Delivery,R1,,No,Courier asks the shopkeeper to collect the order from the centre
+4,2026-12-21,5,English,Not clear,OK,,No,
+5,2026-12-21,5,English,Onboarding,R7,,No,New user can't register: device flagged as suspicious and blocked; asks for help
+6,2026-12-21,5,English,Not clear,OK,,No,
+7,2026-12-21,5,English,Not clear,OK,,No,
+8,2026-12-21,4,Hinglish,Not clear,OK,,No,
+9,2026-12-21,5,English,Not clear,OK,,No,
+10,2026-12-21,4,Hinglish,Not clear,OK,,No,
+11,2026-12-21,5,English,Not clear,OK,,No,
+12,2026-12-21,3,Hindi,Onboarding,R6,,No,Can't log in: OTP arrives but the login screen doesn't move forward
+13,2026-12-20,5,English,Not clear,OK,,No,
+14,2026-12-20,1,Hinglish,Ordering,R13,,No,Says brands on the app are fraudulent; lost money on an order
+15,2026-12-20,5,Other,Not clear,OK,,No,
+16,2026-12-20,1,English,Not clear,R0,,No,
+17,2026-12-20,5,Other,Not clear,OK,,No,
+18,2026-12-20,5,Hinglish,Not clear,OK,,No,
+19,2026-12-20,5,Other,Not clear,OK,,No,
+20,2026-12-20,1,English,Ordering,R10,R6,No,Can't reorder: a product vanishes from the app after it is bought once
+21,2026-12-20,1,Other,Delivery,R3,R5,No,One product bundle missing and diapers sent in the wrong size; repeated complaints got no reply
+22,2026-12-19,1,Hinglish,Support,R5,,No,Asks for a dedicated customer care team
+23,2026-12-19,5,Hinglish,Onboarding,R6,,No,Can't enter the OTP; asks for help
+24,2026-12-19,1,Hinglish,Delivery,R3,R5,No,Fewer items delivered than ordered; no reply to complaints
+25,2026-12-19,4,English,Not clear,OK,,No,
+26,2026-12-19,5,English,Not clear,OK,,No,
+27,2026-12-19,5,English,Not clear,OK,,No,
+28,2026-12-19,1,Hinglish,Returns/refunds,R4,R5,No,Refund not received; has tried to reach customer care for 5 days without success
+29,2026-12-19,5,Hinglish,Not clear,OK,,No,
+30,2026-12-18,4,English,Not clear,OK,,No,
+31,2026-12-18,4,English,Not clear,OK,,No,
+32,2026-12-18,1,English,Delivery,R3,,Yes,"Order differs, zero-quantity items billed"
+33,2026-12-18,5,English,Not clear,OK,,No,
+34,2026-12-17,1,Hindi,Delivery,R3,,No,Second time the order arrived short; ₹276 of goods not delivered
+35,2026-12-17,5,Hinglish,Not clear,OK,,No,
+36,2026-12-17,1,Hinglish,Delivery,R1,R2,No,"Delivery is late, and the customer gets marked unavailable"
+37,2026-12-17,1,English,Delivery,R2,,No,"Paid, but orders not delivered for 10 days"
+38,2026-12-17,,English,Not clear,OK,,No,
+39,2026-12-17,4,Hinglish,Not clear,OK,,No,
+40,2026-12-16,2,English,Ordering,R10,,No,Wants a search option
+41,2026-12-16,5,Hindi,Not clear,OK,,No,
+42,2026-12-16,5,English,Not clear,OK,,No,
+43,2026-12-16,1,English,Support,R5,,Yes,No proper support or care number
+44,2026-12-16,4,English,Not clear,OK,,No,
+45,2026-12-16,1,English,Payment,R8,R5,No,Cash on delivery not available; customer care not responding
+46,2026-12-16,4,English,Not clear,OK,,No,
+47,2026-12-16,5,English,Not clear,OK,,No,
+48,2026-12-16,5,Hinglish,Not clear,OK,,No,
+49,2026-12-16,1,Hindi,Rewards,R11,,No,Free gift promised on 11 November not received after a month; 780 reward points deducted for spam the reviewer denies sending
+50,2026-12-16,1,English,Not clear,R0,,No,
+51,2026-12-15,5,English,Not clear,OK,,No,
+52,2026-12-15,5,English,Not clear,OK,,No,
+53,2026-12-15,5,Hinglish,Not clear,OK,,No,
+54,2026-12-15,1,English,Onboarding,R6,,No,"App not working, cannot log in"
+55,2026-12-15,1,Hinglish,Returns/refunds,R4,,No,Prepaid order from 9 December was cancelled; money not returned yet
+56,2026-12-15,3,English,Not clear,OK,,No,
+57,2026-12-15,5,English,Not clear,OK,,No,
+58,2026-12-15,1,English,Support,R5,R3,No,"Tickets not updated, bots only; wrong orders"
+59,2026-12-15,5,Hindi,Not clear,OK,,No,
+60,2026-12-14,1,English,Delivery,R2,,Yes,Prepaid order undelivered after 35 days
+61,2026-12-14,1,Hinglish,Returns/refunds,R5,,No,No answer when trying to return an order
+62,2026-12-14,4,Hinglish,Not clear,OK,,No,
+63,2026-12-14,1,English,Ordering,R6,R7,No,"App not accepting address, cannot order"
+64,2026-12-14,5,English,Not clear,OK,,No,
+65,2026-12-13,4,Hinglish,Ordering,R10,,No,"Likes the app; wants a wider range (sugar, oil, major brands) at fair rates, and no expired goods"
+66,2026-12-13,1,Hinglish,Onboarding,R6,,No,Can't log in
+67,2026-12-13,5,English,Not clear,OK,,No,
+68,2026-12-13,5,Hinglish,Not clear,OK,,No,
+69,2026-12-13,3,English,Not clear,OK,,No,
+70,2026-12-13,4,English,Not clear,OK,,No,
+71,2026-12-13,1,English,Onboarding,R7,,No,App does not work in Patiala
+72,2026-12-13,4,Hindi,Delivery,R7,,No,Delivery isn't available in their area
+73,2026-12-12,5,English,Not clear,OK,,No,
+74,2026-12-12,5,English,Not clear,OK,,No,
+75,2026-12-12,5,Hinglish,Not clear,OK,,No,
+76,2026-12-12,5,English,Not clear,OK,,No,
+77,2026-12-12,5,Hinglish,Not clear,OK,,No,
+78,2026-12-12,2,English,Onboarding,R7,,No,KYC rejected; wants to know how to fix it
+79,2026-12-11,4,English,Ordering,R8,R14,No,Same product's rate raised on second order
+80,2026-12-11,4,English,Not clear,OK,,No,
+81,2026-12-11,1,English,Delivery,R3,R5,No,"Prepaid order incomplete, support unresponsive"
+82,2026-12-11,5,English,Not clear,OK,,No,
+83,2026-12-11,5,English,Not clear,OK,,No,
+84,2026-12-11,1,English,Not clear,R0,,No,
+85,2026-12-10,2,English,Not clear,R0,,No,
+86,2026-12-10,1,English,Onboarding,R6,,No,App won't open past login
+87,2026-12-10,1,Hinglish,Returns/refunds,R4,,No,Cancelled a prepaid order because the address was wrong; money not returned
+88,2026-12-10,1,Hinglish,Delivery,R3,R5,No,Products spoiled before their expiry date; no response to the complaint in over 20 days
+89,2026-12-10,1,Hinglish,Ordering,R8,,No,Minimum order rose from ₹200 on the first order to ₹300 on the next; wants a reasonable limit
+90,2026-12-10,5,English,Not clear,OK,,No,
+91,2026-12-10,1,Hinglish,Ordering,R10,R3,No,Goods are poor and unbranded; advises against installing
+92,2026-12-10,5,English,Not clear,OK,,No,
+93,2026-12-09,5,English,Not clear,OK,,No,
+94,2026-12-09,5,English,Not clear,OK,,Yes,
+95,2026-12-09,1,English,Onboarding,R6,,No,Stuck loading after OTP
+96,2026-12-09,5,English,Not clear,OK,,No,
+97,2026-12-09,5,English,Not clear,OK,,No,
+98,2026-12-09,2,Hinglish,Rewards,R11,,No,Reward for completing a level not received; otherwise finds the service good
+99,2026-12-09,1,Hindi,Not clear,R0,,No,
+100,2026-12-09,1,Hindi,Delivery,R3,R5,No,Only some of the ordered items arrive; the call bot doesn't understand; nobody handles complaint tickets
+101,2026-12-09,1,Hinglish,Delivery,R3,R5,No,No help after receiving wrong items; made a loss; calls no longer answered
+102,2026-12-09,5,English,Not clear,OK,,No,
+103,2026-12-09,4,Hinglish,Not clear,OK,,No,
+104,2026-12-09,5,English,Not clear,OK,,No,
+105,2026-12-09,5,English,Not clear,OK,,No,
+106,2026-12-09,1,English,Returns/refunds,R4,R5,No,"Refund stuck for missing box, AI-only support"
+107,2026-12-09,1,Hinglish,Onboarding,R6,,No,Login doesn't complete after entering the OTP; stays on processing
+108,2026-12-08,5,Hinglish,Not clear,OK,,No,
+109,2026-12-08,4,Hinglish,Not clear,OK,,No,
+110,2026-12-08,1,Hinglish,Not clear,R0,,No,
+111,2026-12-08,5,English,Not clear,OK,,No,
+112,2026-12-08,4,English,Not clear,OK,,No,
+113,2026-12-08,1,Hindi,Delivery,R3,R8,No,"Order arrives short, which they believe is deliberate; says there is no return policy"
+114,2026-12-08,5,Hindi,Not clear,OK,,No,
+115,2026-12-08,1,English,Onboarding,R9,R10,No,"No English, no branded products"
+116,2026-12-08,5,English,Not clear,OK,,No,
+117,2026-12-08,5,Other,Not clear,OK,,No,
+118,2026-12-07,1,Hinglish,Delivery,R3,R5,No,"Hard to resolve short deliveries; no person to talk to, only AI"
+119,2026-12-07,5,English,Not clear,OK,,No,
+120,2026-12-07,5,Hinglish,Not clear,OK,,No,
+121,2026-12-06,4,Hinglish,Not clear,OK,,No,
+122,2026-12-06,5,Hindi,Not clear,OK,,No,
+123,2026-12-06,5,English,Not clear,OK,,No,
+124,2026-12-06,1,English,Not clear,R0,,No,
+125,2026-12-06,1,Hindi,Delivery,R1,R2,No,"Courier won't come to the shop, asks the customer to collect from the centre and threatens to return the parcel; waiting 3 days"
+126,2026-12-06,4,Hindi,Not clear,OK,,No,
+127,2026-12-05,5,English,Not clear,OK,,No,
+128,2026-12-05,1,Hinglish,Ordering,R13,R8,No,Waste of time; says the rates shown are wrong
+129,2026-12-05,1,Hinglish,Delivery,R2,,No,"Order undelivered after about 15 days and not cancelled, though 3–7 days was quoted"
+130,2026-12-05,5,English,Not clear,OK,,No,
+131,2026-12-05,5,English,Not clear,OK,,No,
+132,2026-12-04,1,Hinglish,Not clear,R0,,No,
+133,2026-12-04,5,Hinglish,Not clear,OK,,No,
+134,2026-12-04,5,English,Not clear,OK,,No,
+135,2026-12-04,5,English,Not clear,OK,,No,
+136,2026-12-04,5,English,Not clear,OK,,No,
+137,2026-12-04,5,English,Not clear,OK,,No,
+138,2026-12-04,5,English,Not clear,OK,,No,
+139,2026-12-04,5,English,Not clear,OK,,No,
+140,2026-12-04,2,Hinglish,Support,R5,,No,Service and support are poor; complaints get marked solved while the problem remains
+141,2026-12-03,5,English,Not clear,OK,,No,
+142,2026-12-03,5,English,Not clear,OK,,No,
+143,2026-12-03,5,English,Not clear,OK,,No,
+144,2026-12-03,5,English,Not clear,OK,,No,
+145,2026-12-03,5,Hindi,Not clear,OK,,No,
+146,2026-12-03,1,English,Onboarding,R9,,Yes,"Only in Hindi, cannot understand"
+147,2026-12-03,5,English,Not clear,OK,,No,
+148,2026-12-03,5,English,Not clear,OK,,No,
+149,2026-12-03,5,Hinglish,Not clear,OK,,No,
+150,2026-12-03,1,English,Ordering,R10,,No,Cannot find soaps and cooking oil
+151,2026-12-03,5,English,Not clear,OK,,No,
+152,2026-12-02,5,English,Not clear,OK,,No,
+153,2026-12-02,5,English,Not clear,OK,,No,
+154,2026-12-02,1,Hinglish,Not clear,R0,,No,
+155,2026-12-02,4,English,Not clear,OK,,No,
+156,2026-12-02,5,English,Not clear,OK,,No,
+157,2026-12-02,1,English,Support,R5,,No,Customer care number gives no response
+158,2026-12-02,5,English,Not clear,OK,,No,
+159,2026-12-02,5,English,Not clear,OK,,No,
+160,2026-12-02,5,English,Not clear,OK,,No,
+161,2026-12-02,1,English,Ordering,R12,R5,No,Orders cancelled automatically again and again; agent said she couldn't help
+162,2026-12-02,1,English,Ordering,R10,R9,No,"No search, few brands, incomplete English"
+163,2026-12-02,5,English,Not clear,OK,,No,
+164,2026-12-02,3,English,Delivery,R1,R5,No,"Orders returned without notice, no human support"
+165,2026-12-02,5,English,Not clear,OK,,Yes,
+166,2026-12-02,1,Hinglish,Delivery,R1,,No,Says nobody does home delivery
+167,2026-12-01,5,Hindi,Not clear,OK,,No,
+168,2026-12-01,1,Hindi,Ordering,R14,,No,Prices aren't lower; local market is cheaper and faster
+169,2026-12-01,5,Hindi,Not clear,OK,,No,
+170,2026-12-01,1,Hinglish,Onboarding,R9,,No,Can't understand Hindi; wants Bengali or English
+171,2026-12-01,5,English,Not clear,OK,,No,
+172,2026-12-01,1,English,Not clear,R0,,No,
+173,2026-11-30,5,English,Not clear,OK,,No,
+174,2026-11-30,1,Hinglish,Delivery,R3,,No,Product received differs from the one shown: a small jar instead of a large one
+175,2026-11-30,1,English,Delivery,R2,,No,"Daily delivery messages, undelivered after five days"
+176,2026-11-30,1,English,Rewards,R11,R6,Yes,Rewards arrive broken or damaged; app is very slow
+177,2026-11-29,5,English,Not clear,OK,,No,
+178,2026-11-29,5,English,Not clear,OK,,No,
+179,2026-11-29,3,English,Not clear,OK,,No,
+180,2026-11-29,1,Hinglish,Delivery,R2,R5,No,Order reached the nearby hub but was marked out for delivery for days without arriving; support is poor
+181,2026-11-29,1,Hinglish,Delivery,R2,,No,Delivery keeps being postponed after the courier calls all day
+182,2026-11-29,1,Hinglish,Onboarding,R7,,No,App says the device has been blocked; doesn't know how to fix it
+183,2026-11-29,1,English,Not clear,R0,,No,
+184,2026-11-29,1,Hindi,Not clear,R0,,No,
+185,2026-11-29,5,English,Not clear,OK,,No,
+186,2026-11-29,1,English,Not clear,R13,,No,"Constant unwanted calls, data privacy worry"
+187,2026-11-29,5,Hinglish,Not clear,OK,,No,
+188,2026-11-29,4,English,Not clear,OK,,No,
+189,2026-11-29,5,English,Not clear,OK,,No,
+190,2026-11-29,5,Hindi,Delivery,R3,R4,No,"Good platform, but some items arrived short; reported it and got neither goods nor refund; blames some sellers"
+191,2026-11-28,1,English,Not clear,R0,,No,
+192,2026-11-28,5,Hinglish,Not clear,OK,,No,
+193,2026-11-28,5,Hindi,Not clear,OK,,No,
+194,2026-11-28,5,English,Not clear,OK,,No,
+195,2026-11-28,5,Hindi,Not clear,OK,,No,
+196,2026-11-28,4,Hinglish,Not clear,OK,,No,
+197,2026-11-28,5,Hinglish,Not clear,OK,,No,
+198,2026-11-27,1,English,Ordering,R12,,Yes,"Orders cancelled repeatedly, even prepaid"
+199,2026-11-27,5,English,Not clear,OK,,No,
+200,2026-11-27,4,Hinglish,Not clear,OK,,No,
+201,2026-11-27,1,Hinglish,Support,R5,R3,No,"Order arrived short; support is AI only, which ends the call without helping"
+202,2026-11-27,5,Hinglish,Not clear,OK,,No,
+203,2026-11-26,5,English,Not clear,OK,,No,
+204,2026-11-26,1,English,Returns/refunds,R4,R5,No,"No refund for missing item, support unresponsive"
+205,2026-11-26,5,Other,Not clear,OK,,No,
+206,2026-11-26,5,Hinglish,Not clear,OK,,No,
+207,2026-11-26,5,English,Not clear,OK,,No,
+208,2026-11-26,5,English,Not clear,OK,,No,
+209,2026-11-25,1,English,Not clear,R0,,No,
+210,2026-11-25,5,English,Not clear,OK,,No,
+211,2026-11-25,5,English,Not clear,OK,,No,
+212,2026-11-25,5,Hinglish,Not clear,OK,,No,
+213,2026-11-24,5,Hinglish,Not clear,OK,,No,
+214,2026-11-24,5,Hinglish,Not clear,OK,,No,
+215,2026-11-24,4,English,Not clear,OK,,Yes,
+216,2026-11-24,5,Other,Not clear,OK,,No,
+217,2026-11-24,1,Hinglish,Not clear,R0,,No,
+218,2026-11-24,1,English,Ordering,R14,,No,Says local prices are better
+219,2026-11-24,5,Hinglish,Not clear,OK,,No,
+220,2026-11-24,5,English,Not clear,OK,,No,
+221,2026-11-24,1,English,Delivery,R1,R4,No,"Returned without call, refund not received"
+222,2026-11-24,5,Hinglish,Not clear,OK,,No,
+223,2026-11-24,4,English,Not clear,OK,,Yes,
+224,2026-11-24,3,English,Not clear,OK,,No,
+225,2026-11-24,5,English,Not clear,OK,,No,
+226,2026-11-23,5,Hinglish,Ordering,R10,R14,No,"Praise, but some products are unavailable and some are costly"
+227,2026-11-23,4,Hindi,Not clear,OK,,No,
+228,2026-11-23,,English,Not clear,OK,,No,
+229,2026-11-23,1,Hindi,Delivery,R3,R5,No,"First orders came complete; the last 3 arrived short, with no support or hearing"
+230,2026-11-23,5,English,Not clear,OK,,No,
+231,2026-11-23,1,Hinglish,Delivery,R2,,No,Delivery is very slow
+232,2026-11-23,1,Hinglish,Not clear,R13,,No,Says market rates posted are often wrong and more consumers than shopkeepers use it
+233,2026-11-23,5,Hinglish,Not clear,OK,,No,
+234,2026-11-23,1,English,Not clear,R13,,No,"Feels like news app, not shopping"
+235,2026-11-23,5,Hinglish,Not clear,OK,,No,
+236,2026-11-23,5,English,Not clear,OK,,No,
+237,2026-11-22,5,English,Not clear,OK,,Yes,
+238,2026-11-22,5,Hinglish,Not clear,OK,,No,
+239,2026-11-22,5,Hinglish,Not clear,OK,,No,
+240,2026-11-22,2,English,Onboarding,R9,,Yes,"Hindi only, wants English"
+241,2026-11-22,5,English,Not clear,OK,,No,
+242,2026-11-22,1,Hinglish,Onboarding,R6,,No,Can't sign in or sign up
+243,2026-11-22,5,English,Not clear,OK,,No,
+244,2026-11-21,1,Hinglish,Ordering,R14,,No,"Prices match the local market, so sees no benefit"
+245,2026-11-21,1,Hindi,Onboarding,R7,,No,Licence requirement shuts out small shopkeepers who can't afford one
+246,2026-11-21,5,English,Not clear,OK,,No,
+247,2026-11-21,1,English,Support,R5,,No,No support or communication
+248,2026-11-21,3,Hinglish,Not clear,OK,,No,
+249,2026-11-21,5,English,Not clear,OK,,No,
+250,2026-11-21,1,Hinglish,Not clear,R0,,No,
+251,2026-11-21,5,English,Not clear,OK,,No,
+252,2026-11-21,5,Hindi,Not clear,OK,,No,
+253,2026-11-21,5,English,Not clear,OK,,No,
+254,2026-11-20,5,English,Not clear,OK,,No,
+255,2026-11-20,1,Hinglish,Not clear,R0,,No,
+256,2026-11-20,2,English,Not clear,R0,,No,
+257,2026-11-20,5,English,Not clear,OK,,No,
+258,2026-11-20,1,Hindi,Returns/refunds,R4,R2,No,"After payment, neither goods nor a timely refund; repeated complaints not resolved"
+259,2026-11-20,5,Hinglish,Not clear,OK,,No,
+260,2026-11-20,5,Hinglish,Not clear,OK,,No,
+261,2026-11-20,5,English,Not clear,OK,,No,
+262,2026-11-20,5,Hindi,Not clear,OK,,No,
+263,2026-11-20,1,Hinglish,Onboarding,R9,,No,Can't read Hindi; no English option
+264,2026-11-19,5,Hinglish,Not clear,OK,,No,
+265,2026-11-19,5,Hindi,Not clear,OK,,No,
+266,2026-11-19,5,English,Not clear,OK,,No,
+267,2026-11-19,1,Hinglish,Delivery,R3,R5,No,"Ordered 350 units of a ₹1 item, received 7 packs of a ₹50 one; no return or refund; support unhelpful"
+268,2026-11-19,1,Hinglish,Onboarding,R9,,No,Can't read Hindi script; asks for Roman Hindi or English
+269,2026-11-19,1,Hinglish,Not clear,R0,,No,
+270,2026-11-19,5,Hinglish,Ordering,R13,R8,No,Wants to buy mixed products in one order
+271,2026-11-18,5,English,Not clear,OK,,No,
+272,2026-11-18,5,English,Not clear,OK,,No,
+273,2026-11-18,5,Hindi,Delivery,R2,,No,"Praise, but two orders not received; ₹100 advance paid on one that was due on the 16th"
+274,2026-11-18,5,English,Not clear,OK,,No,
+275,2026-11-18,1,English,Delivery,R3,,Yes,"Fewer items than ordered, money lost"
+276,2026-11-18,5,English,Not clear,OK,,No,
+277,2026-11-18,1,Hinglish,Not clear,R0,,No,
+278,2026-11-17,5,English,Not clear,OK,,No,
+279,2026-11-17,4,English,Not clear,OK,,No,
+280,2026-11-17,1,Hinglish,Delivery,R2,,No,Orders don't arrive on time
+281,2026-11-17,1,English,Delivery,R2,R5,No,"Very long delivery, poor support"
+282,2026-11-17,5,English,Not clear,OK,,Yes,
+283,2026-11-17,5,English,Not clear,OK,,No,
+284,2026-11-17,1,Hindi,Not clear,R0,,No,
+285,2026-11-17,1,Hinglish,Not clear,R0,,No,
+286,2026-11-17,5,English,Not clear,OK,,Yes,
+287,2026-11-16,1,Hinglish,Delivery,R2,R6,No,App is slow; no product has arrived on time
+288,2026-11-16,5,English,Not clear,OK,,No,
+289,2026-11-16,1,Hinglish,Payment,R13,R5,No,Sold products through the app but wasn't paid; complaints get no response
+290,2026-11-16,3,English,Not clear,OK,,No,
+291,2026-11-16,3,English,Ordering,R10,,No,"No edible oil, search shows nothing"
+292,2026-11-16,5,Hinglish,Not clear,OK,,No,
+293,2026-11-16,1,English,Not clear,R0,,No,
+294,2026-11-16,4,English,Not clear,OK,,No,
+295,2026-11-16,5,English,Not clear,OK,,No,
+296,2026-11-16,4,Hindi,Not clear,OK,,No,
+297,2026-11-16,5,Hinglish,Not clear,OK,,No,
+298,2026-11-15,2,English,Not clear,OK,,No,
+299,2026-11-15,5,English,Not clear,OK,,Yes,
+300,2026-11-15,5,English,Not clear,OK,,No,
+301,2026-11-15,5,English,Not clear,OK,,No,
+302,2026-11-15,5,English,Not clear,OK,,No,
+303,2026-11-15,5,Hinglish,Not clear,OK,,No,
+304,2026-11-15,5,English,Not clear,OK,,No,
+305,2026-11-15,5,English,Not clear,OK,,No,
+306,2026-11-15,5,English,Not clear,OK,,No,
+307,2026-11-15,5,English,Not clear,OK,,No,
+308,2026-11-14,4,English,Not clear,OK,,No,
+309,2026-11-14,5,English,Not clear,OK,,No,
+310,2026-11-14,5,Hinglish,Not clear,OK,,No,
+311,2026-11-14,5,Hinglish,Not clear,OK,,No,
+312,2026-11-14,5,English,Not clear,OK,,No,
+313,2026-11-14,5,Hinglish,Not clear,OK,,No,
+314,2026-11-14,5,English,Not clear,OK,,No,
+315,2026-11-14,5,Hinglish,Not clear,OK,,No,
+316,2026-11-14,2,English,Not clear,OK,,No,
+317,2026-11-14,1,Hinglish,Delivery,R2,R5,No,Prepaid order neither delivered nor cancelled after 15 days; money stuck; no support
+318,2026-11-14,5,English,Not clear,OK,,No,
+319,2026-11-14,5,English,Not clear,OK,,No,
+320,2026-11-14,5,English,Not clear,OK,,Yes,
+321,2026-11-14,5,English,Not clear,OK,,No,
+322,2026-11-13,1,English,Delivery,R2,,No,"Advance taken, products repeatedly not delivered"
+323,2026-11-13,1,English,Delivery,R1,R5,No,"Returned without call, only robot support"
+324,2026-11-13,5,English,Not clear,OK,,No,
+325,2026-11-13,5,English,Not clear,OK,,No,
+326,2026-11-13,1,Hinglish,Not clear,R0,,No,
+327,2026-11-13,3,English,Not clear,OK,,No,
+328,2026-11-13,3,English,Onboarding,R6,,Yes,Blank white page on opening
+329,2026-11-13,5,English,Not clear,OK,,Yes,
+330,2026-11-12,5,English,Not clear,OK,,No,
+331,2026-11-12,5,Hinglish,Not clear,OK,,No,
+332,2026-11-12,5,English,Not clear,OK,,No,
+333,2026-11-12,1,English,Ordering,R10,,No,"Only local chocolates, biscuits and small spice packs; no refined oil or dry fruits"
+334,2026-11-12,5,English,Not clear,OK,,No,
+335,2026-11-12,5,English,Not clear,OK,,Yes,
+336,2026-11-12,5,English,Not clear,OK,,No,
+337,2026-11-11,1,Hinglish,Not clear,R0,,No,
+338,2026-11-11,1,English,Not clear,R0,,No,
+339,2026-11-11,5,English,Not clear,OK,,No,
+340,2026-11-11,1,English,Onboarding,R6,,No,App fails after verification
+341,2026-11-11,5,Hinglish,Not clear,OK,,No,
+342,2026-11-11,5,English,Not clear,OK,,No,
+343,2026-11-10,1,English,Ordering,R10,R14,No,Mostly goods sold at MRP and local brands
+344,2026-11-10,5,Hindi,Not clear,OK,,No,
+345,2026-11-10,5,English,Not clear,OK,,No,
+346,2026-11-10,4,English,Not clear,OK,,No,
+347,2026-11-10,5,Hinglish,Not clear,OK,,No,
+348,2026-11-10,1,Hinglish,Rewards,R6,R11,No,Points balance fell to zero after logging in on a new phone; no help
+349,2026-11-10,5,English,Not clear,OK,,No,
+350,2026-11-09,3,Hinglish,Not clear,OK,,No,
+351,2026-11-09,5,Hinglish,Payment,R8,,No,"Wants debit card, credit card and net banking as payment options"
+352,2026-11-09,5,Hindi,Not clear,OK,,No,
+353,2026-11-08,5,English,Not clear,OK,,No,
+354,2026-11-08,5,Hindi,Delivery,R2,,No,Orders don't arrive on time
+355,2026-11-08,5,English,Not clear,OK,,No,
+356,2026-11-08,5,English,Not clear,OK,,No,
+357,2026-11-08,5,English,Not clear,OK,,No,
+358,2026-11-08,4,Hinglish,Not clear,OK,,No,
+359,2026-11-08,5,English,Not clear,OK,,No,
+360,2026-11-08,2,English,Not clear,R13,R10,No,Posts take 2–3 days to go live; products sorted into the wrong sections
+361,2026-11-08,5,English,Not clear,OK,,No,
+362,2026-11-07,4,English,Not clear,OK,,No,
+363,2026-11-07,5,English,Not clear,OK,,No,
+364,2026-11-07,5,English,Not clear,OK,,No,
+365,2026-11-07,1,English,Rewards,R11,R5,Yes,"Level rewards missing, ten complaints ignored"
+366,2026-11-07,4,English,Not clear,OK,,No,
+367,2026-11-07,4,English,Not clear,OK,,No,
+368,2026-11-07,1,Hinglish,Onboarding,R6,,No,Can't undo after tapping the wrong option
+369,2026-11-07,4,Hinglish,Rewards,R11,,No,Level 5 reward not received since December 2025
+370,2026-11-06,5,English,Not clear,OK,,No,
+371,2026-11-06,1,English,Delivery,R2,R5,No,"Very late, must chase courier, rude support"
+372,2026-11-06,1,Hinglish,Delivery,R2,R11,No,Orders take 10 days and reward gifts 2 months; no support; posts get rejected
+373,2026-11-06,5,English,Not clear,OK,,No,
+374,2026-11-06,5,English,Not clear,OK,,No,
+375,2026-11-06,1,English,Support,R5,R2,No,"AI voice only, order three days undelivered"
+376,2026-11-05,5,Hindi,Not clear,OK,,No,
+377,2026-11-05,1,Hinglish,Delivery,R2,,No,Orders are late or never delivered
+378,2026-11-05,5,English,Not clear,OK,,No,
+379,2026-11-05,5,English,Not clear,OK,,No,
+380,2026-11-05,5,Hinglish,Not clear,OK,,No,
+381,2026-11-05,4,English,Ordering,R10,,No,Wants more brands
+382,2026-11-05,5,English,Not clear,OK,,No,
+383,2026-11-04,5,English,Not clear,OK,,No,
+384,2026-11-04,1,English,Onboarding,R13,R6,No,"Confusing app, videos play in background"
+385,2026-11-04,3,English,Not clear,OK,,No,
+386,2026-11-04,5,English,Not clear,OK,,No,
+387,2026-11-04,5,Hinglish,Not clear,OK,,No,
+388,2026-11-04,5,Hindi,Not clear,OK,,No,
+389,2026-11-04,5,Hinglish,Not clear,OK,,No,
+390,2026-11-04,5,Hindi,Not clear,OK,,No,
+391,2026-11-04,5,English,Not clear,OK,,No,
+392,2026-11-03,5,English,Not clear,OK,,No,
+393,2026-11-03,1,English,Not clear,R0,,No,
+394,2026-11-03,5,English,Not clear,OK,,No,
+395,2026-11-03,5,English,Not clear,OK,,No,
+396,2026-11-03,5,Hindi,Not clear,OK,,No,
+397,2026-11-03,4,Hindi,Not clear,OK,,No,
+398,2026-11-03,5,English,Not clear,OK,,Yes,
+399,2026-11-03,4,English,Not clear,OK,,No,
+400,2026-11-02,1,English,Onboarding,R9,,No,"Hindi default, no language option"
